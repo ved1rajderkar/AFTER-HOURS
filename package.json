@@ -1,0 +1,24 @@
+{
+  "name": "productivity-hub",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "pnpm --filter server dev & pnpm --filter web dev",
+    "dev:web": "pnpm --filter web dev",
+    "dev:server": "pnpm --filter server dev",
+    "build:web": "pnpm --filter web build",
+    "build:server": "pnpm --filter server build",
+    "start:server": "pnpm --filter server start",
+    "preview:web": "pnpm --filter web preview",
+    "install:all": "pnpm install",
+    "lint": "pnpm --filter ... lint"
+  },
+  "devDependencies": {
+    "@rollup/rollup-win32-x64-msvc": "^4.60.1",
+    "typescript": "^5.5.0"
+  }
+}
