@@ -7,6 +7,6 @@
   NODE_VERSION = "20"
 
 [[redirects]]
-  from = "/*"
+  from = "https://devserver-main--startling-custard-10c8a0.netlify.app/"
   to = "/index.html"
   status = 200
